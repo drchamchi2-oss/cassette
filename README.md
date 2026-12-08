@@ -10,6 +10,8 @@ commit.
 `cassette` fixes that the way VCR cassettes fixed HTTP tests: **record once against a real
 model, replay forever without one.**
 
+Demo video (3:03): https://youtu.be/BksLnSni3hI
+
 ```bash
 # 1. record a real run (this one used a local Qwen3-0.6B behind Ollama)
 python -m cassette record --dir runs/demo -- \
@@ -42,7 +44,7 @@ $ python -m cassette replay --dir runs/demo --strict -- python -m openminion run
 [replay] exit=2
 ```
 
-The demo video (`downloads/cassette_demo.mp4`, 3:03) shows both runs, the drift failure and the
+The [demo video](https://youtu.be/BksLnSni3hI) (3:03) shows both runs, the drift failure and the
 cassette of a tool-using agent.
 
 ## How it works

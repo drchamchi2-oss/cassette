@@ -1,7 +1,11 @@
 # Cortensor Hackathon #5 — submission pack
 
-Everything a submitter needs, ready to paste. The only missing pieces are the public
-repository URL and the video URL, which need the push and the upload.
+Everything a submitter needs, ready to paste.
+
+* Public repository: https://github.com/drchamchi2-oss/cassette
+* Demo video (3:03, unlisted, link-only): https://youtu.be/BksLnSni3hI
+* Submission PR: https://github.com/cortensor/community-projects/pull/151 (`apps/cassette`, MIT, openminion==0.1.25)
+* DoraHacks build: submitted under Cortensor Hackathon #5 (`dorahacks.io/hackathon/2418`)
 
 ## Pull request text (to the Hackathon #5 submission repository)
 
@@ -12,8 +16,8 @@ repository URL and the video URL, which need the push and the upload.
 > identical requests. `cassette` records a real run through a local proxy and replays it in CI
 > with no model, no network and no API key, and it fails the build when a prompt drifts.
 >
-> * **Project:** `<repository URL>`
-> * **Demo (3:03):** `<video URL>`
+> * **Project:** <https://github.com/drchamchi2-oss/cassette>
+> * **Demo (3:03):** <https://youtu.be/BksLnSni3hI>
 > * **Run it:** `pip install openminion`, then `python -m cassette record --dir runs/demo -- python -m openminion run "…"` and `python -m cassette replay --dir runs/demo -- …`
 > * **Tests:** `python -m unittest discover -s tests` — 7 tests, no model, no network.
 >
@@ -46,12 +50,6 @@ repository URL and the video URL, which need the push and the upload.
 
 openminion 0.1.25 · Python 3.12 · Ollama 0.40.21 (CPU only) · Qwen3-0.6B Q5_K_M · 4 cores,
 3.8 GB RAM, no GPU.
-
-## What is left for the account owner
-
-1. `git clone downloads/cassette_repo.bundle cassette` (or `git push` the working copy).
-2. Upload `downloads/cassette_demo.mp4` to YouTube (unlisted is fine) and paste the URL above.
-3. Open the pull request with the text at the top of this file.
 
 Nothing in the repository contains credentials: the throwaway key used for the video is not
 stored, and the cassettes contain only model requests and responses.
