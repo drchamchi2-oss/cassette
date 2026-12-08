@@ -5,7 +5,7 @@ Everything a submitter needs, ready to paste.
 * Public repository: https://github.com/drchamchi2-oss/cassette
 * Demo video (3:03, unlisted, link-only): https://youtu.be/BksLnSni3hI
 * Submission PR: https://github.com/cortensor/community-projects/pull/151 (`apps/cassette`, MIT, openminion==0.1.25)
-* DoraHacks build: submitted under Cortensor Hackathon #5 (`dorahacks.io/hackathon/2418`)
+* DoraHacks build: https://dorahacks.io/build/53733 — submitted to Cortensor Hackathon #5 (`dorahacks.io/hackathon/2418`), status Under Review
 
 ## Pull request text (to the Hackathon #5 submission repository)
 
